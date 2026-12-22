@@ -1,0 +1,6 @@
+{
+ "first_light": {"name": "First Light", "giver": "Maren", "stages": [["talk_maren", "Speak with Maren by the waystone"], ["catch_any", "Befriend a wild creature with a chime"], ["return_maren", "Tell Maren about your new friend"]], "reward": {"silverchime": 5, "salve": 3}, "coins": 60},
+ "echoes": {"name": "Scattered Echoes", "giver": "Maren", "stages": [["shards", "Find Echo Shards hidden across the valley", 5], ["return_maren", "Bring the Echo Shards to Maren"]], "reward": {"starchime": 3}, "coins": 200},
+ "cracked": {"name": "The Cracked Mountain", "giver": "Tobin", "stages": [["befriend_cragmaw", "Befriend a Cragmaw on the Cragspire"], ["return_tobin", "Show Tobin your Cragmaw"]], "reward": {"tonic": 4, "starchime": 1}, "coins": 150},
+ "hymn": {"name": "What the Stones Hum", "giver": "", "stages": [["hymn", "Repeat the melody at the Elderwood ruins"]], "reward": {"starchime": 2, "dawnfeather": 2}, "coins": 120}
+}

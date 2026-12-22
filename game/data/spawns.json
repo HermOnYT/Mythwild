@@ -1,0 +1,8 @@
+{
+ "meadow": {"name": "Sunmeadow", "at": [-72, 156], "r": 92, "table": [["mossprig", 5, 2, 5, "any"], ["thornelope", 4, 3, 6, "day"], ["cindle", 1.2, 3, 5, "any"]]},
+ "forest": {"name": "Elderwood", "at": [-96, -120], "r": 116, "table": [["mossprig", 6, 4, 8, "any"], ["thornelope", 3.5, 5, 9, "any"], ["cindle", 1.2, 5, 8, "night"]]},
+ "fen": {"name": "Glimmerfen", "at": [-160, 30], "r": 92, "table": [["mossprig", 6, 3, 7, "any"], ["maravane", 1.0, 7, 10, "night"], ["maravane", 1.4, 7, 10, "rain"]]},
+ "crag": {"name": "The Cragspire", "at": [156, -84], "r": 112, "table": [["cragmaw", 4, 9, 14, "any"], ["cindle", 4, 7, 10, "any"], ["scorchscale", 0.6, 14, 17, "night"]]},
+ "lake": {"name": "Mirrormere", "at": [176, 180], "r": 100, "table": [["maravane", 4, 8, 12, "any"], ["thornelope", 2, 6, 9, "day"], ["mossprig", 2, 6, 9, "any"]]},
+ "vale": {"name": "Willowmere Vale", "at": [0, 0], "r": 9999, "table": [["mossprig", 7, 2, 5, "any"], ["thornelope", 2, 3, 6, "day"], ["cindle", 1, 3, 5, "any"]]}
+}
