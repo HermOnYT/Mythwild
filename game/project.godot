@@ -1,0 +1,74 @@
+config_version=5
+
+[application]
+
+config/name="Mythwild"
+config/description="A creature-collecting adventure RPG."
+config/version="0.1.0"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+boot_splash/bg_color=Color(0.043, 0.086, 0.082, 1)
+boot_splash/show_image=false
+config/icon="res://icon.svg"
+
+[autoload]
+
+Game="*res://src/game.gd"
+Sound="*res://src/sound.gd"
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[importer_defaults]
+
+texture={
+"compress/high_quality": true,
+"compress/mode": 2,
+"detect_3d/compress_to": 0,
+"mipmaps/generate": true
+}
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=2
+textures/default_filters/anisotropic_filtering_level=3
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+environment/ssao/quality=2
+anti_aliasing/quality/use_debanding=true
+occlusion_culling/use_occlusion_culling=false
+
+[shader_globals]
+
+wind_time={
+"type": "float",
+"value": 0.0
+}
+wind_power={
+"type": "float",
+"value": 1.0
+}
+player_pos={
+"type": "vec3",
+"value": Vector3(0, 0, 0)
+}
+wetness={
+"type": "float",
+"value": 0.0
+}
+night={
+"type": "float",
+"value": 0.0
+}
+arena={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}

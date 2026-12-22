@@ -1,0 +1,9 @@
+# Godot
+.godot/
+*.translation
+export/
+# Python
+__pycache__/
+# Blender backups
+*.blend1
+art/preview/

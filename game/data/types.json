@@ -1,0 +1,12 @@
+{
+ "nature": {"name": "Nature", "color": "#6fae4a", "beats": ["water", "earth"]},
+ "fire": {"name": "Fire", "color": "#ee6a34", "beats": ["nature", "ice"]},
+ "water": {"name": "Water", "color": "#3f9fd8", "beats": ["fire", "earth"]},
+ "earth": {"name": "Earth", "color": "#b98647", "beats": ["fire", "lightning"]},
+ "wind": {"name": "Wind", "color": "#8fd3c1", "beats": ["nature", "shadow"]},
+ "ice": {"name": "Ice", "color": "#a5e0f5", "beats": ["wind", "nature"]},
+ "lightning": {"name": "Lightning", "color": "#f4cf3c", "beats": ["water", "wind"]},
+ "light": {"name": "Light", "color": "#fff0b0", "beats": ["shadow", "ice"]},
+ "shadow": {"name": "Shadow", "color": "#7a62a8", "beats": ["arcane", "light"]},
+ "arcane": {"name": "Arcane", "color": "#d977d0", "beats": ["light", "lightning"]}
+}

@@ -1,0 +1,10 @@
+{
+ "reedchime": {"name": "Reed Chime", "kind": "chime", "power": 1.0, "price": 12, "color": "#b9c56a", "text": "Hollow reeds on a cord. The first chime anyone learns."},
+ "silverchime": {"name": "Silver Chime", "kind": "chime", "power": 1.8, "price": 60, "color": "#cfdbe6", "text": "Clear and patient. Holds a note for a full minute."},
+ "starchime": {"name": "Star Chime", "kind": "chime", "power": 3.0, "price": 240, "color": "#d9a6ff", "text": "Cast from fallen glass. Nearly anything will answer it."},
+ "salve": {"name": "Moss Salve", "kind": "heal", "heal": 40, "price": 14, "color": "#7fbf6a", "text": "Restores 40 health."},
+ "tonic": {"name": "River Tonic", "kind": "heal", "heal": 120, "price": 38, "color": "#5bb4e0", "text": "Restores 120 health and clears ailments."},
+ "dawnfeather": {"name": "Dawnfeather", "kind": "revive", "price": 75, "color": "#ffdf9e", "text": "Wakes a fainted companion at half health."},
+ "sweetberry": {"name": "Sweetberry", "kind": "bait", "price": 8, "color": "#e2547a", "text": "Plain, honest and popular. In battle it makes a wild creature far easier to befriend."},
+ "echoshard": {"name": "Echo Shard", "kind": "key", "color": "#48e8d8", "text": "A sliver of an old song. Maren will want to hear about these."}
+}
